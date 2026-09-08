@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/QYNTRAIX/.github/main/profile/logo.png" width="200">
 
-# 🛡️ QYNTRAIX Cyber Defense
+# 🛡️ Qyntraix Global  Cyber Defense
 
 ### Securing Beyond Limits
 
